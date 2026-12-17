@@ -4,3 +4,4 @@ Testing automatic GitHub trigger.
 Testing automatic Jenkins trigger.
 Testing automatic Jenkins trigger.
 Maven
+maven
